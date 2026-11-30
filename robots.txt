@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://martinaveresvarska.github.io/my-website/sitemap.xml
